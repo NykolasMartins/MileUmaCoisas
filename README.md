@@ -1,4 +1,4 @@
-# Veredas — Jornal Digital
+# Mil e Uma Coisas — Jornal Digital
 
 Site de jornal digital moderno desenvolvido em HTML, CSS e JavaScript puro.
 Tema claro com destaque em roxo `#261f60`.

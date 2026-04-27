@@ -104,7 +104,7 @@ const NOTICIAS = [
     data: "27 Abr 2025",
     leitura: "3 min",
     categoria: "esporte",
-    imagem: "https://media.canva.com/v2/image-resize/format:PNG/height:533/quality:100/uri:ifs%3A%2F%2FM%2Fab1a8be6-48ff-480d-9da1-05e4f7970653/watermark:F/width:800?csig=AAAAAAAAAAAAAAAAAAAAANE8kKuVnOwJF4gibZ7oYIDOLxXGdY1pQqDr2fAftg6x&exp=1777255998&osig=AAAAAAAAAAAAAAAAAAAAAC3q2y1zHnu36-K5a0_hYaydR2aVnqKQdNyZg-xLyGzi&signer=media-rpc&x-canva-quality=screen",
+    imagem: "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/lamine-yamal-espanha-nations-league-e1757769922444.jpg?w=1200&h=1200&crop=1",
     destaque: true,
     tags: ["futebol", "seleção", "espanha", "copa do mundo"]
   },

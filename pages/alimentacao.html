@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Veredas — Alimentação. Gastronomia, receitas, tendências e o melhor do universo culinário."
+    />
+    <title>Alimentação — Veredas Jornal Digital</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/noticia.css" />
+
+    <style>
+      /* Estilos específicos da página de Alimentação */
+      .recipe-card {
+        background: var(--color-surface);
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--color-gray-100);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+        transition:
+          transform var(--transition-base),
+          box-shadow var(--transition-base);
+      }
+
+      .recipe-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .recipe-card__image {
+        aspect-ratio: 4/3;
+        background-color: var(--color-gray-100);
+        overflow: hidden;
+        position: relative;
+      }
+
+      .recipe-card__image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-slow);
+      }
+
+      .recipe-card:hover .recipe-card__image img {
+        transform: scale(1.05);
+      }
+
+      .recipe-card__body {
+        padding: var(--space-5);
+      }
+
+      .recipe-card__title {
+        font-family: var(--font-serif);
+        font-size: var(--text-lg);
+        color: var(--color-black);
+        margin-bottom: var(--space-2);
+      }
+
+      .recipe-card__meta {
+        display: flex;
+        gap: var(--space-4);
+        font-size: var(--text-xs);
+        color: var(--color-gray-500);
+      }
+
+      .recipe-card__meta-item {
+        display: flex;
+        align-items: center;
+        gap: var(--space-1);
+      }
+
+      .food-tips {
+        background: linear-gradient(135deg, #fafafa 0%, #f0f0f0 100%);
+        border-radius: var(--radius-xl);
+        padding: var(--space-8);
+        border: 1px solid var(--color-gray-100);
+        margin-bottom: var(--space-8);
+      }
+
+      .food-tips__title {
+        font-family: var(--font-serif);
+        font-size: var(--text-xl);
+        color: var(--color-black);
+        margin-bottom: var(--space-5);
+        display: flex;
+        align-items: center;
+        gap: var(--space-3);
+      }
+
+      .food-tips__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-4);
+      }
+
+      .food-tip-item {
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        padding: var(--space-4);
+        border: 1px solid var(--color-gray-100);
+      }
+
+      .food-tip-item__icon {
+        font-size: 1.5rem;
+        margin-bottom: var(--space-2);
+      }
+
+      .food-tip-item__title {
+        font-size: var(--text-sm);
+        font-weight: 700;
+        color: var(--color-dark);
+        margin-bottom: var(--space-1);
+      }
+
+      .food-tip-item__desc {
+        font-size: var(--text-xs);
+        color: var(--color-gray-500);
+        line-height: 1.5;
+      }
+
+      @media (max-width: 768px) {
+        .food-tips__grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ── Header (injetado via JS) ── -->
+    <div id="site-header-placeholder"></div>
+
+    <!-- ── Page Hero ── -->
+    <div class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Seção</p>
+        <h1 class="page-hero__title">🍽️ Alimentação</h1>
+        <p class="page-hero__desc">
+          Gastronomia, receitas, tendências alimentares, restaurantes e o melhor
+          do universo culinário brasileiro e internacional.
+        </p>
+      </div>
+    </div>
+
+    <main>
+      <div class="container">
+        <div class="page-layout">
+          <!-- ── Conteúdo Principal ── -->
+          <div>
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="../index.html" class="breadcrumb__item">Início</a>
+              <span class="breadcrumb__sep">›</span>
+              <span class="breadcrumb__item breadcrumb__item--current"
+                >Alimentação</span
+              >
+            </nav>
+
+            <!-- Destaque -->
+            <div id="featured-section">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Dicas rápidas -->
+            <div class="food-tips">
+              <h3 class="food-tips__title">🌟 Dicas da Semana</h3>
+              <div class="food-tips__grid">
+                <div class="food-tip-item">
+                  <div class="food-tip-item__icon">🥗</div>
+                  <p class="food-tip-item__title">Alimentação Saudável</p>
+                  <p class="food-tip-item__desc">
+                    Inclua mais vegetais coloridos no prato para garantir
+                    variedade de nutrientes.
+                  </p>
+                </div>
+                <div class="food-tip-item">
+                  <div class="food-tip-item__icon">🫙</div>
+                  <p class="food-tip-item__title">Fermentados</p>
+                  <p class="food-tip-item__desc">
+                    Kefir, kombucha e iogurte natural são aliados da saúde
+                    intestinal.
+                  </p>
+                </div>
+                <div class="food-tip-item">
+                  <div class="food-tip-item__icon">🌿</div>
+                  <p class="food-tip-item__title">Ingredientes Locais</p>
+                  <p class="food-tip-item__desc">
+                    Valorize produtos regionais: mais frescos, mais nutritivos e
+                    sustentáveis.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filter-bar">
+              <span class="filter-bar__label">Filtrar:</span>
+              <button class="filter-btn active" data-filtro="todos">
+                Todos
+              </button>
+              <button class="filter-btn" data-filtro="gastronomia">
+                Gastronomia
+              </button>
+              <button class="filter-btn" data-filtro="receitas">
+                Receitas
+              </button>
+              <button class="filter-btn" data-filtro="tendencias">
+                Tendências
+              </button>
+              <button class="filter-btn" data-filtro="restaurantes">
+                Restaurantes
+              </button>
+            </div>
+
+            <!-- Grid de notícias -->
+            <div class="news-grid news-grid--2" id="news-grid">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Paginação -->
+            <div class="pagination">
+              <button class="pagination__btn pagination__btn--nav">
+                ← Anterior
+              </button>
+              <button class="pagination__btn active">1</button>
+              <button class="pagination__btn">2</button>
+              <button class="pagination__btn">3</button>
+              <button class="pagination__btn pagination__btn--nav">
+                Próxima →
+              </button>
+            </div>
+          </div>
+
+          <!-- ── Sidebar ── -->
+          <aside class="sidebar">
+            <!-- Widget: Mais lidas -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Mais lidas</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div class="popular-list" id="popular-list">
+                  <!-- Renderizado via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Receita da semana -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Receita da Semana</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div style="text-align: center; padding: var(--space-4) 0">
+                  <div style="font-size: 3rem; margin-bottom: var(--space-3)">
+                    🥔
+                  </div>
+                  <p
+                    style="
+                      font-family: var(--font-serif);
+                      font-size: var(--text-lg);
+                      font-weight: 700;
+                      color: var(--color-dark);
+                      margin-bottom: var(--space-2);
+                    "
+                  >
+                    Batata sanfonada
+                  </p>
+                  <p
+                    style="
+                      font-size: var(--text-sm);
+                      color: var(--color-gray-500);
+                      margin-bottom: var(--space-4);
+                    "
+                  >
+                    Experimente essa receita fácil e deliciosa, perfeita para um almoço
+                  </p>
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      gap: var(--space-4);
+                      font-size: var(--text-xs);
+                      color: var(--color-gray-500);
+                    "
+                  >
+                    <span>⏱ 1 hr 30 min</span>
+                    <span>👥 8 porções</span>
+                    <span>⭐ Fácil</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Newsletter -->
+            <div class="newsletter-widget">
+              <h3 class="newsletter-widget__title">Newsletter Gastronômica</h3>
+              <p class="newsletter-widget__desc">
+                Receitas, tendências e novidades do mundo da gastronomia toda
+                semana.
+              </p>
+              <form class="newsletter-form" onsubmit="return false;">
+                <input
+                  type="email"
+                  class="newsletter-form__input"
+                  placeholder="Seu e-mail"
+                />
+                <button type="submit" class="newsletter-form__btn">
+                  Inscrever-se
+                </button>
+              </form>
+            </div>
+
+            <!-- Widget: Outras seções -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Outras seções</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div style="display: flex; flex-direction: column; gap: 0.5rem">
+                  <a
+                    href="atualidades.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >📰 Atualidades</a
+                  >
+                  <a
+                    href="esporte.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >⚽ Esporte</a
+                  >
+                  <a
+                    href="entretenimento.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >🎬 Entretenimento</a
+                  >
+                  <a
+                    href="eventos.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >📅 Eventos</a
+                  >
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- ── Footer (injetado via JS) ── -->
+    <div id="site-footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="../js/noticias.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script>
+      const CATEGORIA_ATUAL = "alimentacao";
+
+      // Inicializa componentes
+      initComponents(false);
+
+      // Destaque
+      (function () {
+        const destaque = getDestaqueCategoria(CATEGORIA_ATUAL);
+        const el = document.getElementById("featured-section");
+        if (el && destaque) el.innerHTML = renderFeatured(destaque);
+      })();
+
+      // Grid de notícias
+      (function () {
+        const el = document.getElementById("news-grid");
+        if (!el) return;
+        const noticias = getNoticiasSecundarias(CATEGORIA_ATUAL);
+        el.innerHTML = noticias.map((n) => renderCard(n)).join("");
+      })();
+
+      // Popular (sidebar)
+      (function () {
+        const el = document.getElementById("popular-list");
+        if (!el) return;
+        const noticias = getNoticiasPorCategoria(CATEGORIA_ATUAL).slice(0, 5);
+        el.innerHTML = noticias
+          .map((n, i) => renderPopularItem(n, i + 1))
+          .join("");
+      })();
+    </script>
+  </body>
+</html>

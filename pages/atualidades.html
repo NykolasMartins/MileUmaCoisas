@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Veredas — Atualidades. Notícias sobre política, economia, sociedade e tecnologia."
+    />
+    <title>Atualidades — Veredas Jornal Digital</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/noticia.css" />
+  </head>
+  <body>
+    <!-- ── Header (injetado via JS) ── -->
+    <div id="site-header-placeholder"></div>
+
+    <!-- ── Page Hero ── -->
+    <div class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Seção</p>
+        <h1 class="page-hero__title">📰 Atualidades</h1>
+        <p class="page-hero__desc">
+          Política, economia, sociedade, tecnologia e tudo o que acontece no
+          Brasil e no mundo. Informação precisa e contextualizada para você.
+        </p>
+      </div>
+    </div>
+
+    <main>
+      <div class="container">
+        <div class="page-layout">
+          <!-- ── Conteúdo Principal ── -->
+          <div>
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="../index.html" class="breadcrumb__item">Início</a>
+              <span class="breadcrumb__sep">›</span>
+              <span class="breadcrumb__item breadcrumb__item--current"
+                >Atualidades</span
+              >
+            </nav>
+
+            <!-- Destaque -->
+            <div id="featured-section">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Filtros -->
+            <div class="filter-bar">
+              <span class="filter-bar__label">Filtrar:</span>
+              <button class="filter-btn active" data-filtro="todos">
+                Todos
+              </button>
+              <button class="filter-btn" data-filtro="legislacao">
+                Legislação
+              </button>
+              <button class="filter-btn" data-filtro="economia">
+                Economia
+              </button>
+              <button class="filter-btn" data-filtro="tecnologia">
+                Tecnologia
+              </button>
+              <button class="filter-btn" data-filtro="sociedade">
+                Sociedade
+              </button>
+            </div>
+
+            <!-- Grid de notícias -->
+            <div class="news-grid news-grid--2" id="news-grid">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Paginação -->
+            <div class="pagination">
+              <button class="pagination__btn pagination__btn--nav">
+                ← Anterior
+              </button>
+              <button class="pagination__btn active">1</button>
+              <button class="pagination__btn">2</button>
+              <button class="pagination__btn">3</button>
+              <button class="pagination__btn pagination__btn--nav">
+                Próxima →
+              </button>
+            </div>
+          </div>
+
+          <!-- ── Sidebar ── -->
+          <aside class="sidebar">
+            <!-- Widget: Mais lidas -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Mais lidas</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div class="popular-list" id="popular-list">
+                  <!-- Renderizado via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Newsletter -->
+            <div class="newsletter-widget">
+              <h3 class="newsletter-widget__title">Newsletter</h3>
+              <p class="newsletter-widget__desc">
+                Receba as principais notícias de Atualidades direto no seu
+                e-mail, todos os dias.
+              </p>
+              <form class="newsletter-form" onsubmit="return false;">
+                <input
+                  type="email"
+                  class="newsletter-form__input"
+                  placeholder="Seu e-mail"
+                />
+                <button type="submit" class="newsletter-form__btn">
+                  Inscrever-se
+                </button>
+              </form>
+            </div>
+
+            <!-- Widget: Outras seções -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Outras seções</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div style="display: flex; flex-direction: column; gap: 0.5rem">
+                  <a
+                    href="esporte.html"
+                    class="footer-col__link"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >⚽ Esporte</a
+                  >
+                  <a
+                    href="entretenimento.html"
+                    class="footer-col__link"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >🎬 Entretenimento</a
+                  >
+                  <a
+                    href="eventos.html"
+                    class="footer-col__link"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >📅 Eventos</a
+                  >
+                  <a
+                    href="alimentacao.html"
+                    class="footer-col__link"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >🍽️ Alimentação</a
+                  >
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- ── Footer (injetado via JS) ── -->
+    <div id="site-footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="../js/noticias.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script>
+      const CATEGORIA_ATUAL = "atualidades";
+
+      // Inicializa componentes
+      initComponents(false);
+
+      // Destaque
+      (function () {
+        const destaque = getDestaqueCategoria(CATEGORIA_ATUAL);
+        const el = document.getElementById("featured-section");
+        if (el && destaque) el.innerHTML = renderFeatured(destaque);
+      })();
+
+      // Grid de notícias
+      (function () {
+        const el = document.getElementById("news-grid");
+        if (!el) return;
+        const noticias = getNoticiasSecundarias(CATEGORIA_ATUAL);
+        el.innerHTML = noticias.map((n) => renderCard(n)).join("");
+      })();
+
+      // Popular (sidebar)
+      (function () {
+        const el = document.getElementById("popular-list");
+        if (!el) return;
+        const noticias = getNoticiasPorCategoria(CATEGORIA_ATUAL).slice(0, 5);
+        el.innerHTML = noticias
+          .map((n, i) => renderPopularItem(n, i + 1))
+          .join("");
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Artigo completo — Veredas Jornal Digital"
+    />
+    <title>Artigo — Veredas</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/noticia.css" />
+  </head>
+  <body>
+    <!-- ── Header (injetado via JS) ── -->
+    <div id="site-header-placeholder"></div>
+
+    <!-- ══════════════════════════════════════════
+       PÁGINA DA NOTÍCIA
+  ══════════════════════════════════════════ -->
+    <main id="noticia-main">
+      <article class="noticia-article">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb container" aria-label="Breadcrumb">
+          <a href="../index.html" class="breadcrumb__item">Início</a>
+          <span class="breadcrumb__sep">›</span>
+          <a href="#" class="breadcrumb__item" id="breadcrumb-categoria"
+            >Categoria</a
+          >
+          <span class="breadcrumb__sep">›</span>
+          <span
+            class="breadcrumb__item breadcrumb__item--current"
+            id="breadcrumb-titulo"
+            >Artigo</span
+          >
+        </nav>
+
+        <!-- Header do Artigo -->
+        <header class="noticia-header">
+          <div class="container">
+            <div class="noticia-header__badge">
+              <span class="badge" id="noticia-badge">Categoria</span>
+            </div>
+            <h1 class="noticia-header__title" id="noticia-titulo">
+              Carregando...
+            </h1>
+            <p class="noticia-header__subtitle" id="noticia-subtitulo"></p>
+            <div class="noticia-header__meta">
+              <span class="noticia-header__author" id="noticia-autor"
+                >Autor</span
+              >
+              <span class="noticia-header__separator">·</span>
+              <span class="noticia-header__date" id="noticia-data">Data</span>
+              <span class="noticia-header__separator">·</span>
+              <span class="noticia-header__reading" id="noticia-leitura"
+                >Tempo</span
+              >
+            </div>
+          </div>
+        </header>
+
+        <!-- Imagem Principal -->
+        <figure class="noticia-image-wrap" id="noticia-image-container">
+          <!-- Renderizado via JS -->
+        </figure>
+
+        <!-- Corpo do Artigo -->
+        <div class="noticia-body container">
+          <div class="noticia-content" id="noticia-conteudo">
+            <!-- Renderizado via JS -->
+          </div>
+
+          <!-- Tags -->
+          <div class="noticia-tags" id="noticia-tags-section">
+            <!-- Renderizado via JS -->
+          </div>
+
+          <!-- Compartilhar -->
+          <div class="noticia-share">
+            <h3 class="noticia-share__title">Compartilhar</h3>
+            <div class="noticia-share__buttons">
+              <button
+                class="share-btn share-btn--facebook"
+                onclick="shareOnFacebook()"
+              >
+                <span>Facebook</span>
+              </button>
+              <button
+                class="share-btn share-btn--twitter"
+                onclick="shareOnTwitter()"
+              >
+                <span>Twitter</span>
+              </button>
+              <button
+                class="share-btn share-btn--whatsapp"
+                onclick="shareOnWhatsApp()"
+              >
+                <span>WhatsApp</span>
+              </button>
+              <button class="share-btn share-btn--copy" onclick="copyLink()">
+                <span>Copiar link</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <hr class="noticia-divider" />
+
+          <!-- Notícias Relacionadas -->
+          <section class="noticia-related">
+            <h3 class="noticia-related__title">Leia também</h3>
+            <div class="noticia-related__grid" id="noticia-relacionadas">
+              <!-- Renderizado via JS -->
+            </div>
+          </section>
+        </div>
+
+        <!-- Botão Voltar (Mobile) -->
+        <div class="noticia-footer-mobile">
+          <a href="javascript:history.back()" class="btn btn--secondary">
+            ← Voltar
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <!-- ── Footer (injetado via JS) ── -->
+    <div id="site-footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="../js/noticias.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/noticia-page.js"></script>
+  </body>
+</html>

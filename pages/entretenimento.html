@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Veredas — Entretenimento. Cinema, música, teatro, streaming e cultura pop."
+    />
+    <title>Entretenimento — Veredas Jornal Digital</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+    <link rel="stylesheet" href="../css/noticia.css" />
+  </head>
+  <body>
+    <!-- ── Header (injetado via JS) ── -->
+    <div id="site-header-placeholder"></div>
+
+    <!-- ── Page Hero ── -->
+    <div class="page-hero">
+      <div class="container">
+        <p class="page-hero__eyebrow">Seção</p>
+        <h1 class="page-hero__title">🎬 Entretenimento</h1>
+        <p class="page-hero__desc">
+          Cinema, música, teatro, streaming, literatura e cultura pop. Tudo o
+          que você precisa saber sobre o universo do entretenimento nacional e
+          internacional.
+        </p>
+      </div>
+    </div>
+
+    <main>
+      <div class="container">
+        <div class="page-layout">
+          <!-- ── Conteúdo Principal ── -->
+          <div>
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="../index.html" class="breadcrumb__item">Início</a>
+              <span class="breadcrumb__sep">›</span>
+              <span class="breadcrumb__item breadcrumb__item--current"
+                >Entretenimento</span
+              >
+            </nav>
+
+            <!-- Destaque -->
+            <div id="featured-section">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Filtros -->
+            <div class="filter-bar">
+              <span class="filter-bar__label">Filtrar:</span>
+              <button class="filter-btn active" data-filtro="todos">
+                Todos
+              </button>
+              <button class="filter-btn" data-filtro="cinema">Cinema</button>
+              <button class="filter-btn" data-filtro="musica">Música</button>
+              <button class="filter-btn" data-filtro="teatro">Teatro</button>
+              <button class="filter-btn" data-filtro="streaming">
+                Streaming
+              </button>
+            </div>
+
+            <!-- Grid de notícias -->
+            <div class="news-grid news-grid--2" id="news-grid">
+              <!-- Renderizado via JS -->
+            </div>
+
+            <!-- Paginação -->
+            <div class="pagination">
+              <button class="pagination__btn pagination__btn--nav">
+                ← Anterior
+              </button>
+              <button class="pagination__btn active">1</button>
+              <button class="pagination__btn">2</button>
+              <button class="pagination__btn">3</button>
+              <button class="pagination__btn pagination__btn--nav">
+                Próxima →
+              </button>
+            </div>
+          </div>
+
+          <!-- ── Sidebar ── -->
+          <aside class="sidebar">
+            <!-- Widget: Mais lidas -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Mais lidas</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div class="popular-list" id="popular-list">
+                  <!-- Renderizado via JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Em cartaz -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Em Destaque</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div style="display: flex; flex-direction: column; gap: 1rem">
+                  
+                  <div style="padding-bottom: 0.75rem; border-bottom: 1px solid var(--color-gray-100);">
+                    <p style="font-size: var(--text-xs); color: var(--color-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
+                      Cinema
+                    </p>
+                    <p style="font-size: var(--text-sm); font-weight: 600; color: var(--color-dark);">
+                      Estreia de Mortal Kombat 2
+                    </p>
+                    <p style="font-size: var(--text-xs); color: var(--color-gray-500);">
+                      Quinta (07/05) · Adaptação dos Games
+                    </p>
+                  </div>
+
+                  <div style="padding-bottom: 0.75rem; border-bottom: 1px solid var(--color-gray-100);">
+                    <p style="font-size: var(--text-xs); color: var(--color-gray-500); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
+                      Cultura Geek
+                    </p>
+                    <p style="font-size: var(--text-sm); font-weight: 600; color: var(--color-dark);">
+                      Star Wars Day (May the 4th)
+                    </p>
+                    <p style="font-size: var(--text-xs); color: var(--color-gray-500);">
+                      Segunda (04/05) · Ótimo para buscar e trocar colecionáveis da saga
+                    </p>
+                  </div>
+
+                  <div>
+                    <p style="font-size: var(--text-xs); color: var(--color-gray-500); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
+                      Streaming
+                    </p>
+                    <p style="font-size: var(--text-sm); font-weight: 600; color: var(--color-dark);">
+                      Clássicos entram na Netflix
+                    </p>
+                    <p style="font-size: var(--text-xs); color: var(--color-gray-500);">
+                      Sexta (01/05) · Jumanji, Tropas Estelares e mais
+                    </p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget: Newsletter -->
+            <div class="newsletter-widget">
+              <h3 class="newsletter-widget__title">Newsletter Cultural</h3>
+              <p class="newsletter-widget__desc">
+                Cinema, música e cultura no seu e-mail toda semana.
+              </p>
+              <form class="newsletter-form" onsubmit="return false;">
+                <input
+                  type="email"
+                  class="newsletter-form__input"
+                  placeholder="Seu e-mail"
+                />
+                <button type="submit" class="newsletter-form__btn">
+                  Inscrever-se
+                </button>
+              </form>
+            </div>
+
+            <!-- Widget: Outras seções -->
+            <div class="sidebar-widget">
+              <div class="sidebar-widget__header">
+                <span class="sidebar-widget__title">Outras seções</span>
+              </div>
+              <div class="sidebar-widget__body">
+                <div style="display: flex; flex-direction: column; gap: 0.5rem">
+                  <a
+                    href="atualidades.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >📰 Atualidades</a
+                  >
+                  <a
+                    href="esporte.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >⚽ Esporte</a
+                  >
+                  <a
+                    href="eventos.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      border-bottom: 1px solid var(--color-gray-100);
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >📅 Eventos</a
+                  >
+                  <a
+                    href="alimentacao.html"
+                    style="
+                      color: var(--color-dark);
+                      font-size: var(--text-sm);
+                      padding: 0.5rem 0;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.5rem;
+                      transition: color 0.2s;
+                    "
+                    >🍽️ Alimentação</a
+                  >
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- ── Footer (injetado via JS) ── -->
+    <div id="site-footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="../js/noticias.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/search.js"></script>
+    <script>
+      const CATEGORIA_ATUAL = "entretenimento";
+
+      // Inicializa componentes
+      initComponents(false);
+
+      // Destaque
+      (function () {
+        const destaque = getDestaqueCategoria(CATEGORIA_ATUAL);
+        const el = document.getElementById("featured-section");
+        if (el && destaque) el.innerHTML = renderFeatured(destaque);
+      })();
+
+      // Grid de notícias
+      (function () {
+        const el = document.getElementById("news-grid");
+        if (!el) return;
+        const noticias = getNoticiasSecundarias(CATEGORIA_ATUAL);
+        el.innerHTML = noticias.map((n) => renderCard(n)).join("");
+      })();
+
+      // Popular (sidebar)
+      (function () {
+        const el = document.getElementById("popular-list");
+        if (!el) return;
+        const noticias = getNoticiasPorCategoria(CATEGORIA_ATUAL).slice(0, 5);
+        el.innerHTML = noticias
+          .map((n, i) => renderPopularItem(n, i + 1))
+          .join("");
+      })();
+    </script>
+  </body>
+</html>
